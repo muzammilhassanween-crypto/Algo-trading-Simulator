@@ -171,7 +171,7 @@ algo-trading-simulator/
 **Muzammil Hassan**
 BSc Computer Science (First Class Honours) · Middlesex University London
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/muzammilhassan)
+[![LinkedIn] https://www.linkedin.com/in/muzammil-hassan-9445ab378/
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/muzammilhassan)
 [![Email](https://img.shields.io/badge/Email-muzammilhassanlwc%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:muzammilhassanlwc@gmail.com)
 
