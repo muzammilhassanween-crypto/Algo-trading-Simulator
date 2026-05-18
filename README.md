@@ -71,7 +71,7 @@ The simulator generates three panels automatically:
 ## Installation
 
 ```bash
-git clone https://github.com/muzammilhassan/algo-trading-simulator
+git clone https://github.com/muzammilhassanween-crypto/Algo-trading-Simulator
 cd algo-trading-simulator
 pip install -r requirements.txt
 python trading_simulator.py
@@ -172,7 +172,7 @@ algo-trading-simulator/
 BSc Computer Science (First Class Honours) · Middlesex University London
 
 [![LinkedIn] https://www.linkedin.com/in/muzammil-hassan-9445ab378/
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/muzammilhassan)
+[![GitHub] https://github.com/muzammilhassanween-crypto
 [![Email](https://img.shields.io/badge/Email-muzammilhassanlwc%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:muzammilhassanlwc@gmail.com)
 
 ---
