@@ -173,10 +173,8 @@ BSc Computer Science (First Class Honours) · Middlesex University London
 
 [![LinkedIn] https://www.linkedin.com/in/muzammil-hassan-9445ab378/
 [![GitHub] https://github.com/muzammilhassanween-crypto
-[![Email](https://img.shields.io/badge/Email-muzammilhassanlwc%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:muzammilhassanlwc@gmail.com)
+[![Email] muzammilhassanlwc@gmail.com 
 
 ---
 
-## License
 
-MIT License · feel free to fork, star, and build on this.
